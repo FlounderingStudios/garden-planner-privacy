@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Privacy Policy — Garden Planner</title>
-<meta name="description" content="Privacy policy for Garden Planner by Floundering Studios. A fully offline app that collects no personal data." />
+<meta name="description" content="Privacy policy for Garden Planner by Floundering Studios. No accounts, ads, or trackers; the optional weather feature sends a location to OpenWeatherMap." />
 <style>
   :root{
     --green:#2E5E3A; --green-dark:#224829; --green-light:#377046;
@@ -53,7 +53,7 @@
 <body>
   <header class="hero">
     <div class="wrap">
-      <span class="badge"><span class="dot"></span> Fully offline · No data collected</span>
+      <span class="badge"><span class="dot"></span> No accounts · No ads · No trackers</span>
       <h1>Privacy Policy</h1>
       <p class="sub">Garden Planner · by Floundering Studios</p>
     </div>
@@ -62,25 +62,26 @@
   <main>
     <section class="card">
       <p class="tl">The short version</p>
-      <p>Garden Planner is a fully offline app. It does <strong>not</strong> collect, transmit,
-      sell, or share any personal information. There are no accounts, no ads, no analytics,
-      no trackers, and no third&#8209;party SDKs. Everything you create stays on your device.</p>
-      <p>The app does not even request internet access, so it is technically incapable of
-      sending your data anywhere.</p>
+      <p>Garden Planner does <strong>not</strong> collect, sell, or share any personal
+      information, and has no accounts, ads, analytics, or trackers. Almost everything you
+      create stays on your device. The one exception is the optional <strong>weather
+      feature</strong>: if you turn it on, the coordinates or place name you choose are sent to
+      OpenWeatherMap, a third&#8209;party weather service, to fetch current conditions and a
+      forecast. Nothing else in the app uses the network.</p>
       <p class="meta" style="margin-top:14px">
-        <b>Effective date:</b> June 24, 2026 &nbsp;·&nbsp; <b>Contact:</b>
+        <b>Effective date:</b> August 10, 2026 &nbsp;·&nbsp; <b>Contact:</b>
         <a href="mailto:ogurrola89@gmail.com">ogurrola89@gmail.com</a>
       </p>
     </section>
 
     <section class="card">
       <h2>Information we collect</h2>
-      <p><strong>None that leaves your device.</strong> Garden Planner has no servers and no
-      network connection. The content you create — gardens, beds, plant placements, seed
+      <p><strong>None that leaves your device, except weather lookups.</strong> Garden Planner
+      has no servers of its own. The content you create — gardens, beds, plant placements, seed
       inventory, journal entries and photos, reminders, and your zone/frost settings — is
       stored <strong>only in the app's private storage on your device</strong>.</p>
-      <p>We do not collect names, email addresses, location, contacts, advertising identifiers,
-      or usage analytics.</p>
+      <p>We do not collect names, email addresses, contacts, advertising identifiers, or usage
+      analytics. We do not have accounts or sign&#8209;in.</p>
 
       <h2>Photos</h2>
       <p>You can attach photos to your garden journal. Photos are added either through your
@@ -91,6 +92,30 @@
       Android's built&#8209;in picker and camera flows, which only hand over the items you
       explicitly select or capture.</p>
 
+      <h2>Weather and location (optional)</h2>
+      <p>Garden Planner can show current conditions and a forecast for your garden using
+      <a href="https://openweathermap.org" target="_blank" rel="noopener">OpenWeatherMap</a>, a
+      third&#8209;party weather service. This feature is off by default and only activates once
+      you set a weather location.</p>
+      <p>You can set a location two ways:</p>
+      <ul>
+        <li><strong>Type a city, state, or ZIP code.</strong> No location permission is
+        needed.</li>
+        <li><strong>Tap "Use my location."</strong> This requests the optional,
+        coarse&#8209;accuracy <code>ACCESS_COARSE_LOCATION</code> permission and reads your
+        device's approximate location once, just to look up nearby weather. The app never
+        tracks your location in the background.</li>
+      </ul>
+      <p>Either way, only the resulting coordinates or place name are sent to OpenWeatherMap to
+      retrieve the weather data — no other app data is included in that request. The chosen
+      location and the most recent weather snapshot are cached locally on your device so the app
+      doesn't have to call OpenWeatherMap every time you open it. OpenWeatherMap's handling of
+      these requests is governed by their own
+      <a href="https://openweathermap.org/privacy-policy" target="_blank" rel="noopener">privacy
+      policy</a>.</p>
+      <p>You can clear your weather location at any time in the app's garden settings, which
+      also deletes the cached weather data from your device.</p>
+
       <h2>Notifications</h2>
       <p>If you choose to set planting, sowing, harvest, or watering reminders, the app
       schedules <strong>local notifications</strong> on your device (this is why Android 13 and
@@ -99,14 +124,19 @@
 
       <h2>Permissions we use</h2>
       <ul>
+        <li><strong>Internet</strong> (<code>INTERNET</code>) — only used to fetch weather data
+        from OpenWeatherMap when you've set a weather location. No other feature uses the
+        network.</li>
+        <li><strong>Location</strong> (<code>ACCESS_COARSE_LOCATION</code>) — optional; only
+        requested if you tap "Use my location" for the weather feature. Entering a city or ZIP
+        code works without it, and the app has no other use for location.</li>
         <li><strong>Notifications</strong> (<code>POST_NOTIFICATIONS</code>) — only to show the
         reminders you set up. Optional; the app works without it.</li>
         <li><strong>Camera (optional feature)</strong> — used indirectly via your device's
         camera app for journal photos. The app does <strong>not</strong> hold a camera
         permission of its own.</li>
       </ul>
-      <p>That is the complete list. There is no internet, location, contacts, microphone, or
-      storage permission.</p>
+      <p>That is the complete list. There is no contacts, microphone, or storage permission.</p>
 
       <h2>Device backup</h2>
       <p>Garden Planner supports Android's standard backup feature. If you have device backup
@@ -120,19 +150,26 @@
       <ul>
         <li>Delete individual items (gardens, beds, plants, seeds, journal entries, reminders)
         from within the app at any time.</li>
+        <li>Clear your weather location in garden settings to remove the saved location and
+        cached forecast.</li>
         <li>Uninstalling Garden Planner removes all of its data from your device.</li>
       </ul>
-      <p>We have no copy of your data and therefore nothing to delete on our end.</p>
+      <p>We have no copy of your data and therefore nothing to delete on our end. OpenWeatherMap
+      receives only the coordinates or place name needed to answer each weather request; we
+      don't control their retention and defer to their privacy policy for that.</p>
 
       <h2>Children's privacy</h2>
       <p>Garden Planner is family&#8209;friendly and collects no personal information from
-      anyone, including children. We do not knowingly collect data from children because we do
-      not collect data at all.</p>
+      anyone, including children. The weather feature is optional and, if used, only sends a
+      location to OpenWeatherMap to fetch a forecast — no other personal data is collected from
+      anyone, including children.</p>
 
       <h2>Security</h2>
-      <p>Your data is stored in the app's private, sandboxed storage area on your device and is
-      not transmitted over any network. As with any device, keeping your phone or tablet secured
-      (screen lock, OS updates) is the best protection for the information on it.</p>
+      <p>Your data is stored in the app's private, sandboxed storage area on your device. The
+      only data that ever leaves the device is the location sent to OpenWeatherMap when you use
+      the weather feature; everything else stays local. As with any device, keeping your phone
+      or tablet secured (screen lock, OS updates) is the best protection for the information on
+      it.</p>
 
       <h2>Changes to this policy</h2>
       <p>If this policy changes, we will update the "Effective date" above and post the revised
