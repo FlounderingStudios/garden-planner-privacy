@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Privacy Policy — Garden Planner</title>
-<meta name="description" content="Privacy policy for Garden Planner by Floundering Studios. No accounts, ads, or trackers; the optional weather feature sends a location to OpenWeatherMap." />
+<meta name="description" content="Privacy policy for Garden Planner by Floundering Studios. No accounts, ads, or trackers; two optional features send a location out - weather to OpenWeatherMap, and aerial photos to a government mapping service." />
 <style>
   :root{
     --green:#2E5E3A; --green-dark:#224829; --green-light:#377046;
@@ -64,20 +64,30 @@
       <p class="tl">The short version</p>
       <p>Garden Planner does <strong>not</strong> collect, sell, or share any personal
       information, and has no accounts, ads, analytics, or trackers. Almost everything you
-      create stays on your device. The one exception is the optional <strong>weather
-      feature</strong>: if you turn it on, the coordinates or place name you choose are sent to
-      OpenWeatherMap, a third&#8209;party weather service, to fetch current conditions and a
-      forecast. Nothing else in the app uses the network.</p>
+      create stays on your device. Two optional features use the network, and only when you
+      use them:</p>
+      <ul>
+        <li>The <strong>weather feature</strong>: the coordinates or place name you choose are
+        sent to OpenWeatherMap, a third&#8209;party weather service, to fetch current conditions
+        and a forecast.</li>
+        <li>The <strong>aerial photo feature</strong>: if you ask the app to fetch an aerial
+        photo of your property, the coordinates you have set are sent to a public mapping
+        service run by a national or regional government agency (for example the U.S.
+        Geological Survey, France's IGN, or the Dutch Kadaster) so it can return a picture of
+        that area. The photo is stored on your device. <strong>Nothing of yours is ever
+        uploaded</strong> — no photos, no garden data, no identifiers.</li>
+      </ul>
+      <p>Nothing else in the app uses the network.</p>
       <p class="meta" style="margin-top:14px">
-        <b>Effective date:</b> August 10, 2026 &nbsp;·&nbsp; <b>Contact:</b>
+        <b>Effective date:</b> August 20, 2026 &nbsp;·&nbsp; <b>Contact:</b>
         <a href="mailto:ogurrola89@gmail.com">ogurrola89@gmail.com</a>
       </p>
     </section>
 
     <section class="card">
       <h2>Information we collect</h2>
-      <p><strong>None that leaves your device, except weather lookups.</strong> Garden Planner
-      has no servers of its own. The content you create — gardens, beds, plant placements, seed
+      <p><strong>None that leaves your device, except the weather and aerial&#8209;photo lookups
+      described above.</strong> Garden Planner has no servers of its own. The content you create — gardens, beds, plant placements, seed
       inventory, journal entries and photos, reminders, and your zone/frost settings — is
       stored <strong>only in the app's private storage on your device</strong>.</p>
       <p>We do not collect names, email addresses, contacts, advertising identifiers, or usage
@@ -88,6 +98,10 @@
       device's <strong>system photo picker</strong> or by taking a picture with your
       <strong>camera app</strong>. Garden Planner only receives the specific images you choose,
       and those images are stored locally within the app. They are never uploaded anywhere.</p>
+      <p>You can also put a photo or site plan underneath your property plan to trace over. That
+      image is either one you supply, exactly as above, or one the app fetches for you from a
+      public government mapping service — see "The short version". Either way it is stored only
+      on your device and is never sent anywhere.</p>
       <p>The app does not request broad storage access or a camera permission — it relies on
       Android's built&#8209;in picker and camera flows, which only hand over the items you
       explicitly select or capture.</p>
@@ -116,6 +130,19 @@
       <p>You can clear your weather location at any time in the app's garden settings, which
       also deletes the cached weather data from your device.</p>
 
+      <h2>Aerial photos (optional)</h2>
+      <p>If you ask the app to fetch an aerial photo of your property, it sends the coordinates
+      you have already set to a public mapping service run by a government agency — which one
+      depends on where you are, for example the U.S. Geological Survey, France's IGN, Spain's
+      Instituto Geográfico Nacional, or the Dutch Kadaster. These services publish their
+      photography under open licences, and the app credits the source on screen as those
+      licences require.</p>
+      <p>Only the coordinates are sent. No garden data, no photos of yours, and no identifier of
+      any kind is included. The returned picture is stored on your device and is not sent
+      anywhere. This feature is entirely optional — you can always supply your own photo or site
+      plan instead — and it is unavailable in countries whose mapping agencies do not publish
+      aerial photography freely.</p>
+
       <h2>Notifications</h2>
       <p>If you choose to set planting, sowing, harvest, or watering reminders, the app
       schedules <strong>local notifications</strong> on your device (this is why Android 13 and
@@ -124,12 +151,15 @@
 
       <h2>Permissions we use</h2>
       <ul>
-        <li><strong>Internet</strong> (<code>INTERNET</code>) — only used to fetch weather data
-        from OpenWeatherMap when you've set a weather location. No other feature uses the
-        network.</li>
+        <li><strong>Internet</strong> (<code>INTERNET</code>) — used to fetch weather data from
+        OpenWeatherMap when you've set a weather location, and to fetch an aerial photo of your
+        property from a public government mapping service if you ask for one. No other feature
+        uses the network.</li>
         <li><strong>Location</strong> (<code>ACCESS_COARSE_LOCATION</code>) — optional; only
-        requested if you tap "Use my location" for the weather feature. Entering a city or ZIP
-        code works without it, and the app has no other use for location.</li>
+        requested if you tap "Use my location". Entering a city or ZIP code works without it.
+        The location you set is used for weather, for working out the sun and shade across your
+        garden, and — only if you ask for an aerial photo — to say which patch of ground to
+        fetch.</li>
         <li><strong>Notifications</strong> (<code>POST_NOTIFICATIONS</code>) — only to show the
         reminders you set up. Optional; the app works without it.</li>
         <li><strong>Camera (optional feature)</strong> — used indirectly via your device's
@@ -156,7 +186,9 @@
       </ul>
       <p>We have no copy of your data and therefore nothing to delete on our end. OpenWeatherMap
       receives only the coordinates or place name needed to answer each weather request; we
-      don't control their retention and defer to their privacy policy for that.</p>
+      don't control their retention and defer to their privacy policy for that. A government
+      mapping service receives only the coordinates needed to return the aerial photo you asked
+      for, and is subject to that agency's own policy.</p>
 
       <h2>Children's privacy</h2>
       <p>Garden Planner is family&#8209;friendly and collects no personal information from
@@ -166,8 +198,9 @@
 
       <h2>Security</h2>
       <p>Your data is stored in the app's private, sandboxed storage area on your device. The
-      only data that ever leaves the device is the location sent to OpenWeatherMap when you use
-      the weather feature; everything else stays local. As with any device, keeping your phone
+      only data that ever leaves the device is a location: sent to OpenWeatherMap when you use
+      the weather feature, and to a government mapping service if you ask it to fetch an aerial
+      photo. Everything else stays local. As with any device, keeping your phone
       or tablet secured (screen lock, OS updates) is the best protection for the information on
       it.</p>
 
